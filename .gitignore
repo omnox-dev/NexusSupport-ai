@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+env/
+.env
+db.sqlite3
+media/
+staticfiles/
+
+# Node / JS
+node_modules/
+dist/
+build/
+.npm
+*.log
+.eslintcache
+
+# OS Files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
