@@ -41,10 +41,17 @@ class TicketViewSet(viewsets.ModelViewSet):
         # Create ticket
         ticket = serializer.save(customer=self.request.user)
         
-        # Trigger real-time AI Copilot analysis on description
+        # Trigger real-time AI Copilot analysis on description (Automated Triage)
         ai_analysis = AICopilotService.analyze_message(ticket.description)
         ticket.customer_sentiment = ai_analysis.get('sentiment', 'NEUTRAL')
         ticket.ai_summary = ai_analysis.get('summary', 'New Ticket')
+        
+        # Automated triage: set category and priority if AI detected specific category or high urgency
+        if ticket.category == 'GENERAL' and ai_analysis.get('category'):
+            ticket.category = ai_analysis.get('category')
+        if ticket.priority == 'LOW' and ai_analysis.get('priority'):
+            ticket.priority = ai_analysis.get('priority')
+            
         ticket.save()
 
         # Log action
@@ -330,3 +337,16 @@ def dashboard_analytics(request):
         'timeline': timeline,
         'leaderboard': leaderboard_data
     })
+
+
+@api_view(['GET'])
+@permission_classes([permissions.AllowAny])
+def system_health_check(request):
+    """
+    Health Check Endpoint: Validates database and external AI service connectivity.
+    """
+    from .connection_checker import check_all_connections
+    health_report = check_all_connections()
+    http_status = status.HTTP_200_OK if health_report["status"] != "UNHEALTHY" else status.HTTP_503_SERVICE_UNAVAILABLE
+    return Response(health_report, status=http_status)
+

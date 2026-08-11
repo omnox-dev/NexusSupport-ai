@@ -1,0 +1,187 @@
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Om Dombe} \\ \vspace{1pt}
+    \small +91 90228 26027 $|$ \href{mailto:om.dombe@indiraicem.ac.in}{\underline{om.dombe@indiraicem.ac.in}} $|$ 
+    \href{https://linkedin.com/in/om-dombe-226960330}{\underline{LinkedIn}} $|$
+    \href{https://github.com/omnox-dev}{\underline{GitHub}} $|$
+    \href{https://portfolio-brutalist-theme.vercel.app}{\underline{Portfolio}} \\
+    \small Pune, India
+\end{center}
+
+
+%----------PROFILE----------
+\section{Profile}
+ \small Enthusiastic and motivated Computer Engineering student with a passion for building practical applications. Proven ability to work on end-to-end projects utilizing AI-native tools and full-stack development workflows. Eager to gain hands-on experience in software development, backend systems, APIs, automation, and web applications, with a strong focus on enhancing programming and problem-solving skills through real-world projects.
+
+
+%-----------SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, C++, JavaScript, HTML, CSS, PHP} \\
+     \textbf{Frameworks/Libraries}{: Django, React.js, Next.js, Django REST Framework} \\
+     \textbf{Tools \& Platforms}{: GitHub, Git, Vercel, MongoDB, Docker, AI-Assisted Development Tools (e.g., Copilot)} \\
+     \textbf{Databases}{: SQLite, PostgreSQL, MySQL} \\
+     \textbf{APIs \& Webhooks}{: REST APIs, JSON, JWT Tokens}
+    }}
+ \end{itemize}
+
+
+%-----------EXPERIENCE-----------
+\section{Professional Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Craftexa Technologies}{Pune, India}
+      {AI Assisted Developer (Freelance)}{Oct 2025 -- Present}
+      \resumeItemListStart
+        \resumeItem{Led technical strategy and system architecture for a student-focused development agency, building high-fidelity web applications from UI scouting to Vercel deployment.}
+        \resumeItem{Refactored and debugged AI-generated code, ensuring clean, maintainable architecture and strict project specification adherence.}
+        \resumeItem{Managed version control using Git/GitHub and executed production deployments on Vercel.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{NexusSupport AI} $|$ \emph{Django, React, TypeScript, Gemini AI, JWT, Recharts} $|$ \href{https://github.com/omnox-dev/NexusSupport-ai}{\underline{GitHub}}}{Jul 2026 -- Present}
+          \resumeItemListStart
+            \resumeItem{Architected a high-fidelity customer support console featuring Role-Based Access Control (RBAC) to support customized workspaces for Customer, Agent, and Admin roles.}
+            \resumeItem{Integrated Gemini API to execute real-time customer sentiment tracking, automated conversational summaries, and smart agent response drafting.}
+            \resumeItem{Implemented a secure private team messaging layer (internal notes) hidden from customers, alongside a robust compliance audit log engine tracking state history.}
+            \resumeItem{Developed interactive analytics dashboards with Recharts, tracking ticket inflow timelines, sentiment distribution curves, and agent resolution leaderboards.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{ATSMaster} $|$ \emph{React, Node.js/Express, Gemini AI} $|$ \href{https://atsmaster.vercel.app/}{\underline{Live Demo}} $|$ \href{https://github.com/omnox-dev/ATS}{\underline{GitHub}}}{Jan 2026 - Present}
+          \resumeItemListStart
+            \resumeItem{Engineered an AI-native resume optimizer leveraging the Gemini API to bypass Applicant Tracking Systems through deep linguistic analysis.}
+            \resumeItem{Architected a Secure Proxy Server with Express to manage API requests, preventing client-side key exposure and securing the architecture.}
+            \resumeItem{Developed an ``Improved Resume'' engine that dynamically rewrites content for JD alignment and exports high-quality PDFs.}
+            \resumeItem{Integrated third-party APIs for enhanced functionality and deployed a mobile-first production build on Vercel.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{SarcasmDetect-AI} $|$ \emph{AI, NLP, React} $|$ \href{https://sarcasm-detect-ai.vercel.app/}{\underline{Live Demo}} $|$ \href{https://github.com/omnox-dev}{\underline{GitHub}}}{Oct 2025 -- Nov 2025}
+          \resumeItemListStart
+            \resumeItem{Developed an AI web application analyzing sarcasm across text, voice, and images to generate deep insights.}
+            \resumeItem{Implemented interpretive analysis features to explain the emotional context and linguistic cues of detected sarcasm.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{SAMS (Student Attendance Management System)} $|$ \emph{HTML, PHP, CSS} $|$ \href{https://github.com/omnox-dev/SAMS-WebApp}{\underline{GitHub}}}{Sep 2025 -- Oct 2025}
+          \resumeItemListStart
+            \resumeItem{Independently architected a ship-ready local application for College ERP attendance, delivered within a 20-hour sprint.}
+            \resumeItem{Resolved complex AI-generated bugs to ensure system stability and accurate data handling.}
+            \resumeItem{Gained foundational experience in database interaction for data management.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Indira College of Engineering and Management}{Pune, India}
+      {Bachelor of Engineering in Computer Engineering; CGPA: 8.06}{2023 -- Present}
+    \resumeSubheading
+      {Shri Mhalsakant Vidyalaya and Jr. College}{Pune, India}
+      {Higher Secondary (12th) -- Science Stream; Percentage: 65.57\%}{2021 -- 2023}
+    \resumeSubheading
+      {CES Prerana Secondary School}{Pune, India}
+      {Secondary School (10th); Percentage: 88.80\%}{2020 -- 2021}
+  \resumeSubHeadingListEnd
+
+
+%-----------COURSES-----------
+\section{Courses \& Certifications}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Python for Data Science} (NPTEL) \hfill Jan 2025 -- Feb 2025 \\
+     \textbf{Programming in Java} (NPTEL) \hfill Jan 2025 -- Apr 2025 \\
+     \textbf{Programming in Modern C++} (NPTEL) \hfill Jul 2024 -- Oct 2024
+    }}
+ \  \end{itemize}
+
+
+%-----------INTERESTS-----------
+\section{Interests}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{Exploring AI and Agent-based systems, Positive Psychology, Mindful Self-reflection}}
+ \end{itemize}
+
+\end{document}
